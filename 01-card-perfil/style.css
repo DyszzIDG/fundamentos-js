@@ -1,0 +1,76 @@
+/* Reset básico para que todo se vea igual en todos los navegadores */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    /* Centrar la tarjeta en pantalla */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card {
+    background: white;
+    width: 350px;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.profile-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #6366f1;
+}
+
+.tag {
+    color: #6366f1;
+    font-weight: bold;
+    font-size: 0.9rem;
+    margin: 0.5rem 0;
+}
+
+.skills {
+    list-style: none;
+    display: flex; /* Flexbox para poner las skills en fila */
+    justify-content: center;
+    gap: 10px;
+    margin: 1.5rem 0;
+}
+
+.skills li {
+    background: #eef2ff;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+}
+
+.card-footer {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    flex: 1; /* Hace que los botones ocupen el mismo espacio */
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 8px;
+    background: #6366f1;
+    color: white;
+    font-weight: bold;
+}
+
+.btn-outline {
+    background: transparent;
+    color: #6366f1;
+    border: 1px solid #6366f1;
+}
