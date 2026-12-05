@@ -1,3 +1,5 @@
+import type { Desarrollador } from './types';
+
 interface Proyecto {
   id: number;
   nombre: string;
