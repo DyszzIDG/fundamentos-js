@@ -7,7 +7,7 @@ function App() {
     const [desarrolladores, setDesarrolladores] = useState<Desarrollador[]>([]);
 
     useEffect(() => {
-        fetch('http://localhost:3002/desarrolladores')
+        fetch('http://localhost:4000/desarrolladores')
             .then((res) => res.json())
             .then((data) => setDesarrolladores(data));
     }, []);

@@ -24,7 +24,7 @@ export default function PerfilForm({ agregarDesarrollador }: Props) {
 
         try {
             // 3. POST: enviamos datos a la API
-            const respuesta = await fetch('http://localhost:3002/desarrolladores', {
+            const respuesta = await fetch('http://localhost:4000/desarrolladores', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' }, // le decimos que enviamos JSON
                 body: JSON.stringify(nuevoDev) // convertimos el objeto a texto JSON
