@@ -1,0 +1,20 @@
+{
+  "desarrolladores": [
+    {
+      "id": 1,
+      "nombre": "Tu Nombre Real",
+      "rol": "Fullstack",
+      "experiencia": 1,
+      "proyectos": [
+        {
+          "id": 1,
+          "nombre": "Card Perfil",
+          "tecnologias": [
+            "HTML",
+            "CSS"
+          ]
+        }
+      ]
+    }
+  ]
+}
